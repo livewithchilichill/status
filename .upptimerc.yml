@@ -1,0 +1,37 @@
+# Change these first
+owner: livewithchilichill # Your GitHub organization or username, where this repository lives
+repo: status # The name of this repository
+
+sites:
+  - name: Lw/CC Passport
+    url: https://passport.livewith.cc
+  - name: 全国公演地图
+    url: https://livewith.cc
+  - name: 现地笔记
+    url: https://we.livewith.cc
+  - name: 厚嘴唇星人名片
+    url: https://i.livewith.cc
+  - name: 同好地图
+    url: https://here.livewith.cc
+  - name: 厚嘴唇空间站
+    url: https://ccspace.chikuu.top
+  - name: 厚嘴唇星网络信息中心
+    url: https://nic.livewith.cc
+
+status-website:
+  # Add your custom domain name, or remove the `cname` line if you don't have a domain
+  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
+  cname: status.livewith.cc
+  # baseUrl: /your-repo-name
+  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
+  name: Lw/CC Status
+  introTitle: "**Lw/CC Status** — 实时服务状态监控"
+  introMessage: 实时监测 LiveWith ChiliChill 相关服务与站点的可用性及响应时间。数据由 [GitHub Actions](https://github.com/$OWNER/$REPO) 自动采集并驱动。
+  navbar:
+    - title: Status
+      href: /
+    - title: GitHub
+      href: https://github.com/$OWNER/$REPO
+
+# Upptime also supports notifications, assigning issues, and more
+# See https://upptime.js.org/docs/configuration
