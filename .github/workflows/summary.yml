@@ -27,6 +27,7 @@ concurrency:
 permissions:
   contents: write
   issues: read
+  pull-requests: write
 jobs:
   release:
     name: Generate README
