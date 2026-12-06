@@ -23,10 +23,12 @@ status-website:
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
   cname: status.livewith.cc
   # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Lw/CC Status
-  introTitle: "**Lw/CC Status** — 实时服务状态监控"
-  introMessage: 实时监测 LiveWith ChiliChill 相关服务与站点的可用性及响应时间。数据由 [GitHub Actions](https://github.com/$OWNER/$REPO) 自动采集并驱动。
+  logoUrl: https://status.livewith.cc/logo.png
+  favicon: https://status.livewith.cc/logo.png
+  themeUrl: https://status.livewith.cc/theme.css
+  name: Live with ChiliChill Status
+  introTitle: "**Live with ChiliChill Status**"
+  introMessage: "Real-time uptime and response time monitoring for services across and affiliated with the Live with ChiliChill network. Powered by GitHub Actions.<br>实时监测 Live with ChiliChill 网群旗下和关联服务的可用性及响应时间。数据由 GitHub Actions 自动采集并驱动。"
   navbar:
     - title: Status
       href: /

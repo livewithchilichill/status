@@ -1,0 +1,35 @@
+/* Custom theme matching the Live with ChiliChill Status logo palette */
+:root {
+  --body-background-color: #eef5ff;
+  --body-text-color: #07134d;
+  --card-background-color: #ffffff;
+  --nav-background-color: #ffffff;
+  --nav-border-bottom-color: #c7dcff;
+  --nav-current-border-bottom-color: #cc1414;
+  --card-border-color: #c7dcff;
+  --down-border-left-color: #cc1414;
+  --down-background-color: #ffe3e3;
+  --degraded-border-left-color: #f59e0b;
+  --up-border-left-color: #16a34a;
+  --tag-color: #ffffff;
+  --tag-up-background-color: #16a34a;
+  --tag-down-background-color: #cc1414;
+  --tag-degraded-background-color: #f59e0b;
+  --change-background-color: #f59e0b;
+  --error-button-border-color: #990f0f;
+  --error-button-background-color: #cc1414;
+  --error-button-color: #ffffff;
+  --submit-button-border-color: #000066;
+  --submit-button-background-color: #000080;
+  --submit-button-color: #ffffff;
+  --graph-opacity: 1;
+  --graph-filter: none;
+}
+
+a {
+  color: #000080;
+}
+
+a:hover {
+  color: #cc1414;
+}
